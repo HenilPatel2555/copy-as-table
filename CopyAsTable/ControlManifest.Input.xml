@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="CopyTools" constructor="CopyAsTable" version="1.0.0" display-name-key="Copy as Table" description-key="Copies rows as a formatted table for Outlook, Word and Excel" control-type="virtual">
+    <external-service-usage enabled="false"></external-service-usage>
+    <property name="headerColor" display-name-key="Header color" description-key="Header background color, like #0F6CBD" of-type="SingleLine.Text" usage="input" required="false" default-value="#0F6CBD" />
+    <property name="showStripes" display-name-key="Show stripes" description-key="Light gray on every second row" of-type="TwoOptions" usage="input" required="false" default-value="true" />
+    <property name="buttonText" display-name-key="Button text" description-key="The text on the button" of-type="SingleLine.Text" usage="input" required="false" default-value="Copy table" />
+    <property name="dateFormat" display-name-key="Date format" description-key="Optional, like dd/MM/yyyy or dd MMM yyyy. Empty keeps the app format." of-type="SingleLine.Text" usage="input" required="false" />
+    <data-set name="sampleDataSet" display-name-key="Table data"></data-set>
+    <resources>
+      <code path="index.ts" order="1"/>
+      <platform-library name="React" version="16.14.0" />
+    </resources>
+  </control>
+</manifest>
